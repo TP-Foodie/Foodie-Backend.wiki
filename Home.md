@@ -2,6 +2,7 @@ Welcome to the Foodie-Backend wiki!
 
 ## Production
 - [Web admin](https://foodie-web-admin.herokuapp.com/)
+- [API](https://t2-foodie-server.herokuapp.com)
 
 ## Docs
 - [Release Plan](https://docs.google.com/spreadsheets/d/1V6PulNcmdxFSB4VBtAvh1eBTG40W4kyfb-GfkZr9fRQ/edit?usp=sharing)
