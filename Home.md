@@ -9,3 +9,4 @@ Welcome to the Foodie-Backend wiki!
 - [Board](https://github.com/orgs/TP-Foodie/projects/1)
 - [Foodie Domain Draw](https://drive.google.com/file/d/1k9G-86XaIRk5_bCndACpeLWaIXKC86YI/view?usp=sharing)
 - [Enunciado](https://github.com/taller-de-programacion-2/taller-de-programacion-2.github.io/blob/master/trabajo-practico/enunciados/2019/2/tp/foodie.md)
+- [Manuales](https://drive.google.com/drive/folders/1k8cvao_VkwRwW7iNbeImM1wZPS8EEvdH?usp=sharing)
